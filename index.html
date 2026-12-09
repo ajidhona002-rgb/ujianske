@@ -289,7 +289,7 @@ self.onmessage=async e=>{__fast=e.data.fast;__lim=e.data.lim;__t0=performance.no
    PENGATURAN: tempel URL Web App Google Apps Script (berakhiran /exec)
    di antara tanda kutip. Kosongkan untuk mode lokal (tanpa server).
    ===================================================================== */
-const API_URL='';
+const API_URL='https://script.google.com/macros/s/AKfycbzFs2Ze2MtsYp1XbRAoZudnByDB0CzWzcD_TbjMNsLoXSajykUhSBEyxlbiyrEgJVLG/exec';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LS={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}},del(k){try{localStorage.removeItem(k)}catch{}}};
